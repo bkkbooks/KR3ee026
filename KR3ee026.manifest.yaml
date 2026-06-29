@@ -1,0 +1,363 @@
+canonical_identifier: bkk:krp/KR3ee026/v1
+canonical_location: https://kanripo.org/bkk/KR3ee026/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十四經發揮
+  identifiers:
+    krp: KR3ee026
+  tags:
+    kr-categories: KR3ee
+    tls-dates: dat04310
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ee026.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ee026_000.yaml, hash: 'sha256:b6d2a27a336d97aa51d1e3cab7a8147400c88e407f32b5f59ec9760e890db5fe'}
+  - {seq: 1, filename: KR3ee026_001.yaml, hash: 'sha256:2df8a95ef202f7bbe16d34b029c9b4cca0e81fb28e069ec3f0e1a14dc1dd959d'}
+  - {seq: 2, filename: KR3ee026_002.yaml, hash: 'sha256:1c1ddb95b1c70e231644805f9dad9578c666e1d930eb2a13be1079e350014f1a'}
+  - {seq: 3, filename: KR3ee026_003.yaml, hash: 'sha256:29d1ea928a4740c436ba6d255b038f5b570e3d1c9446618170d2cfd8ebe3294b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ee026_000.markers.yaml, hash: 'sha256:522daf533a410e774086eb8258416ed32729e19dcafdb7471de159ba32a083d7'}
+  - {seq: 1, role: markers, filename: assets/KR3ee026_001.markers.yaml, hash: 'sha256:d8acb03310ae72ab3510e69d59998181ffaec405e7a69ae66f33cf8aeab1192d'}
+  - {seq: 2, role: markers, filename: assets/KR3ee026_002.markers.yaml, hash: 'sha256:d00eb92905febd99be6dfbc607072bf24e80d5958d467883c41c4f6f82162c10'}
+  - {seq: 3, role: markers, filename: assets/KR3ee026_003.markers.yaml, hash: 'sha256:187787447b9e555cb794bc724e07474019896ff77c0118466aa8eed3aa9b06d3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ee026_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 409
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee026_jc_000-d3.h1s1
+    span:
+    - front
+    - 409
+    - 903
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee026_jc_000-d4.h1s1
+    span:
+    - front
+    - 903
+    - 1722
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee026_jc_000-d6.h1s1
+    span:
+    - front
+    - 1722
+    - 2391
+  label: 新刊十四經絡發揮序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee026_jc_000-d5.h1s1
+    span:
+    - body
+    - 0
+    - 217
+  label: 凡例
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ee026_jc_001-d7.h1s1
+    span:
+    - body
+    - 0
+    - 1346
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ee026_jc_001-d7d2
+    span:
+    - body
+    - 2
+    - 1346
+  label: 手足陰陽流注篇
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.h1s1
+    span:
+    - body
+    - 0
+    - 15122
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8d2
+    span:
+    - body
+    - 2
+    - 15122
+  label: 十四經脈氣所發篇
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d2
+    span:
+    - body
+    - 10
+    - 947
+  label: 手太陰肺經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d3
+    span:
+    - body
+    - 947
+    - 1838
+  label: 手陽明大腸經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d4
+    span:
+    - body
+    - 1838
+    - 3598
+  label: 足陽明胃經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d5
+    span:
+    - body
+    - 3598
+    - 4549
+  label: 足太陰脾經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d6
+    span:
+    - body
+    - 4549
+    - 5111
+  label: 手少陰心經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d7
+    span:
+    - body
+    - 5111
+    - 5993
+  label: 手太陽小腸經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d8
+    span:
+    - body
+    - 5993
+    - 7890
+  label: 足太陽膀胱經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d9
+    span:
+    - body
+    - 7890
+    - 8883
+  label: 足少陰腎經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d10
+    span:
+    - body
+    - 8883
+    - 9514
+  label: 手厥陰心包經之歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d11
+    span:
+    - body
+    - 9514
+    - 10634
+  label: 手少陽三焦經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d12
+    span:
+    - body
+    - 10634
+    - 12681
+  label: 足少陽膽經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d13
+    span:
+    - body
+    - 12681
+    - 13625
+  label: 足厥陰肝經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d14
+    span:
+    - body
+    - 13625
+    - 14262
+  label: 督脈經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ee026_jc_002-d8.d2d15
+    span:
+    - body
+    - 14262
+    - 15122
+  label: 任脈經穴歌
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.h1s1
+    span:
+    - body
+    - 0
+    - 1652
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9d2
+    span:
+    - body
+    - 2
+    - 1652
+  label: 奇經八脈篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.d2d4
+    span:
+    - body
+    - 197
+    - 539
+  label: 督脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.d2d5
+    span:
+    - body
+    - 539
+    - 764
+  label: 任脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.d2d6
+    span:
+    - body
+    - 764
+    - 993
+  label: 陽蹺脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.d2d7
+    span:
+    - body
+    - 993
+    - 1117
+  label: 陰蹺脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.d2d8
+    span:
+    - body
+    - 1117
+    - 1296
+  label: 衝脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.d2d9
+    span:
+    - body
+    - 1296
+    - 1469
+  label: 陽維脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.d2d10
+    span:
+    - body
+    - 1469
+    - 1564
+  label: 陰維脈
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ee026_jc_003-d9.d2d11
+    span:
+    - body
+    - 1564
+    - 1652
+  label: 帶脈
+  type: section
+  level: 3
+hash: sha256:6967cc0aa130eb60ed2e034232b00b5942c7bb4afb75500b975bf12a6927fb64
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
