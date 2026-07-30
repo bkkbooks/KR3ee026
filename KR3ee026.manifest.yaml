@@ -17,12 +17,12 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ee026_000.yaml, hash: 'sha256:b162bcf12a7415dd62a08ea6bd0e51839eccf3013e2109935d2b7f24ed524d39'}
+  - {seq: 0, filename: KR3ee026_000.yaml, hash: 'sha256:0e372bce3a6bf7679457c23ff8253d802c6595d43e9d32b659ed3ae64e54767b'}
   - {seq: 1, filename: KR3ee026_001.yaml, hash: 'sha256:2df8a95ef202f7bbe16d34b029c9b4cca0e81fb28e069ec3f0e1a14dc1dd959d'}
   - {seq: 2, filename: KR3ee026_002.yaml, hash: 'sha256:3f236f2ed1d1796790985c1a497c93e803c8c3e66401e9a456087278e6369275'}
   - {seq: 3, filename: KR3ee026_003.yaml, hash: 'sha256:29d1ea928a4740c436ba6d255b038f5b570e3d1c9446618170d2cfd8ebe3294b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ee026_000.markers.yaml, hash: 'sha256:1c60e1fdc9bcb2c1409ce95a59d05777c38ae6a242a20804e85193b779c6370b'}
+  - {seq: 0, role: markers, filename: assets/KR3ee026_000.markers.yaml, hash: 'sha256:cca19b436297a192f53bf1ba5bc78d7b822f9063f3da8091b044c08bb24a321b'}
   - {seq: 1, role: markers, filename: assets/KR3ee026_001.markers.yaml, hash: 'sha256:5fd2d7c7bfcabdd0ebfd4d29e9362c7e651af320659d9b89f1cb25c7cc944dec'}
   - {seq: 2, role: markers, filename: assets/KR3ee026_002.markers.yaml, hash: 'sha256:ea296145e7341191fa1bf29f7dcf31681bae8ca6839ef9d5f4a0cc5a38642c78'}
   - {seq: 3, role: markers, filename: assets/KR3ee026_003.markers.yaml, hash: 'sha256:01b79c3d44a83ec7abd639049520ff933082c0fb64a2124439d8fcc2e5b8f754'}
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ee026_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 409
   label: 序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ee026_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 409
     - 903
   label: 自序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ee026_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 903
     - 1722
   label: 序
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ee026_jc_000-d6.h1s1
     span:
-    - front
+    - body
     - 1722
     - 2391
   label: 新刊十四經絡發揮序
@@ -72,8 +72,8 @@ table_of_contents:
     marker_id: KR3ee026_jc_000-d5.h1s1
     span:
     - body
-    - 0
-    - 217
+    - 2391
+    - 2608
   label: 凡例
   type: section
   level: 1
@@ -357,7 +357,7 @@ table_of_contents:
   label: 帶脈
   type: section
   level: 3
-hash: sha256:5f4d2238080b1cce32817ed6d2c481e4c45816c4e2712ef8988056f685be4ba3
+hash: sha256:4fe6886b5203ce1649b0521d0b103a4a1e95e74edf6f72ae78ff6f00abc25260
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
